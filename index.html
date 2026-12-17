@@ -51,7 +51,7 @@
         <span class="pill-tag">&#9733; 3.5 Billion Probiotic Strains</span>
         <h1>Support Healthy Teeth &amp; Fresh Breath From the Inside Out</h1>
         <p>Modern oral research highlights the role of beneficial bacteria in maintaining a balanced mouth environment. Discover how a daily dissolvable probiotic tablet supports gum comfort and lasting freshness.</p>
-        <a href="https://clickbank.net" class="cta-btn" rel="nofollow sponsored">Check Official Availability &rarr;</a>
+        <a id="btn1" href="#" onclick="abrirOferta(event)" class="cta-btn" rel="nofollow sponsored">Check Official Availability &rarr;</a>
         <div class="sub-cta">&#10004; 60-Day Money-Back Guarantee &bull; Free US Shipping on Bundles</div>
       </div>
 
@@ -94,7 +94,7 @@
   <section class="cta-banner reveal">
     <h2>Ready to Check Current Bundle Discounts?</h2>
     <p>Visit the official product presentation to view full ingredient details, customer reviews, and current US shipping availability.</p>
-    <a href="https://clickbank.net" class="cta-btn" rel="nofollow sponsored">Go to Official Website &rarr;</a>
+    <a id="btn2" href="#" onclick="abrirOferta(event)" class="cta-btn" rel="nofollow sponsored">Go to Official Website &rarr;</a>
   </section>
 
   <footer class="footer">
@@ -109,6 +109,19 @@
   </footer>
 
   <script>
+    var p1 = "https://";
+    var p2 = "90429d-h1407elle3kfzsklb01";
+    var p3 = ".hop.clickbank.net";
+    var destino = p1 + p2 + p3;
+
+    document.getElementById("btn1").href = destino;
+    document.getElementById("btn2").href = destino;
+
+    function abrirOferta(e) {
+      e.preventDefault();
+      window.location.href = destino;
+    }
+
     window.addEventListener("scroll", function() {
       var s = document.documentElement.scrollTop || document.body.scrollTop;
       var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
