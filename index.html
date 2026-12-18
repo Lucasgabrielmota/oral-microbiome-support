@@ -4,6 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Oral Microbiome Discovery - 3.5B Probiotic Support</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script>
+    (function() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://googletagmanager.com' + '/gtag/js?id=AW-18641415728';
+      document.head.appendChild(s);
+    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18641415728');
+  </script>
+
   <style>
     :root { --primary: #059669; --secondary: #0f172a; --bg: #f8fafc; --card: #ffffff; --text: #334155; --muted: #64748b; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -48,11 +63,11 @@
   <header class="hero">
     <div class="hero-grid">
       <div>
-        <span class="pill-tag">&#9733; 3.5 Billion Probiotic Strains</span>
+        <span class="pill-tag">★ 3.5 Billion Probiotic Strains</span>
         <h1>Support Healthy Teeth &amp; Fresh Breath From the Inside Out</h1>
         <p>Modern oral research highlights the role of beneficial bacteria in maintaining a balanced mouth environment. Discover how a daily dissolvable probiotic tablet supports gum comfort and lasting freshness.</p>
         <a id="btn1" href="#" onclick="abrirOferta(event)" class="cta-btn" rel="nofollow sponsored">Check Official Availability &rarr;</a>
-        <div class="sub-cta">&#10004; 60-Day Money-Back Guarantee &bull; Free US Shipping on Bundles</div>
+        <div class="sub-cta">✔ 60-Day Money-Back Guarantee &bull; Free US Shipping on Bundles</div>
       </div>
 
       <div class="visual-card floating">
@@ -74,17 +89,17 @@
 
     <div class="cards-grid">
       <div class="feature-card">
-        <div class="feature-icon">&#129440;</div>
+        <div class="feature-icon">🦠</div>
         <h3>Lactobacillus Paracasei</h3>
         <p>Selected probiotic strain studied to help support gum health and maintain clear, comfortable sinuses.</p>
       </div>
       <div class="feature-card">
-        <div class="feature-icon">&#10024;</div>
+        <div class="feature-icon">✨</div>
         <h3>B.lactis BL-04&reg;</h3>
         <p>Supports healthy oral bacteria balance alongside everyday respiratory and immune wellness.</p>
       </div>
       <div class="feature-card">
-        <div class="feature-icon">&#127807;</div>
+        <div class="feature-icon">🌿</div>
         <h3>Natural Plant &amp; Mineral Blend</h3>
         <p>Includes peppermint for natural freshness, inulin fiber to nourish good bacteria, and tricalcium phosphate.</p>
       </div>
@@ -112,7 +127,8 @@
     var p1 = "https://";
     var p2 = "90429d-h1407elle3kfzsklb01";
     var p3 = ".hop.clickbank.net";
-    var destino = p1 + p2 + p3;
+    var query = window.location.search;
+    var destino = p1 + p2 + p3 + (query ? query : "");
 
     document.getElementById("btn1").href = destino;
     document.getElementById("btn2").href = destino;
@@ -127,14 +143,16 @@
       var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
       document.getElementById("scroll-progress").style.width = (s / h) * 100 + "%";
     });
-    function revealOnScroll() {
-      var r = document.querySelectorAll(".reveal");
+
+    function revealOnScroll() {       var r = document.querySelectorAll(".reveal");
       for (var i = 0; i < r.length; i++) {
         if (r[i].getBoundingClientRect().top < window.innerHeight - 80) r[i].classList.add("active");
       }
     }
+
     window.addEventListener("scroll", revealOnScroll);
     revealOnScroll();
+
     function toggleLegal(id) {
       var el = document.getElementById(id);
       el.style.display = (el.style.display === "block") ? "none" : "block";
@@ -142,3 +160,4 @@
   </script>
 </body>
 </html>
+
